@@ -20,19 +20,19 @@ An advanced, real-time social media sentiment analytics platform featuring AI-po
 
 ### 📊 Executive Summary & AI Briefing
 *Real-time KPI metrics, global sentiment mapping, and an AI-generated written executive brief.*
-> *(Add your screenshot here)*
+> <img width="1707" height="804" alt="Screenshot 2026-04-28 124047" src="https://github.com/user-attachments/assets/85396d9e-951d-4830-a893-a314a5b22b05" />
 
 ### ⚔️ Competitor Matrix
 *Radar and Pie charts comparing 'Share of Voice' and feature satisfaction against major rivals.*
-> *(Add your screenshot here)*
+> <img width="1534" height="602" alt="Screenshot 2026-04-28 124114" src="https://github.com/user-attachments/assets/ded3cbca-2b5a-4cab-bd3b-b15f561bd468" />
 
 ### 📡 Live Crisis Radar & KOL Tracking
 *Live firehose ingestion simulating real-time posts, highlighting Verified Key Opinion Leaders (KOLs).*
-> *(Add your screenshot here)*
+> <img width="1588" height="784" alt="Screenshot 2026-04-28 124145" src="https://github.com/user-attachments/assets/592637af-5421-49a1-9c42-096a2407fef8" />
 
 ### 🤖 AI Copilot (Explainable AI)
 *Deep dive into specific user complaints to extract actionable semantic drivers and root causes.*
-> *(Add your screenshot here)*
+> <img width="1592" height="865" alt="Screenshot 2026-04-28 124228" src="https://github.com/user-attachments/assets/88b52c61-ce56-4409-8c49-ed21817b3308" />
 
 ---
 
